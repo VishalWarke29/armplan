@@ -1,0 +1,102 @@
+{
+ "scenes": 200,
+ "clearance_m": 0.02,
+ "ik": {
+  "targets": 1000,
+  "success_one_start": 0.792,
+  "success_up_to_5_restarts": 0.969,
+  "median_iterations": 13.0,
+  "median_ms_one_start": 0.7249244998774884,
+  "mean_position_error_mm": 0.5393242725697287,
+  "tolerance": "1 mm and 0.01 rad"
+ },
+ "scenes_where_straight_line_is_blocked": 93,
+ "planning_all_scenes": {
+  "rrt_connect": {
+   "solved": 200,
+   "of": 200,
+   "median_seconds": 0.001760462499987625,
+   "p95_seconds": 0.04589567425006177,
+   "median_collision_checks": 145.0,
+   "median_length_rad": 3.697212053072734
+  },
+  "rrt": {
+   "solved": 186,
+   "of": 200,
+   "median_seconds": 0.0017054074999123259,
+   "p95_seconds": 0.20102062050000313,
+   "median_collision_checks": 145.0,
+   "median_length_rad": 3.8586218243209123
+  }
+ },
+ "planning_blocked_scenes": {
+  "rrt_connect": {
+   "solved": 93,
+   "of": 93,
+   "median_seconds": 0.006811279999965336,
+   "p95_seconds": 0.07199436920004695,
+   "median_collision_checks": 309.0,
+   "median_length_rad": 4.9968819587061
+  },
+  "rrt": {
+   "solved": 79,
+   "of": 93,
+   "median_seconds": 0.034334645000171804,
+   "p95_seconds": 0.6886958710998669,
+   "median_collision_checks": 1392.0,
+   "median_length_rad": 5.6800268671376575
+  }
+ },
+ "blocked_scenes_solved_by_both": {
+  "count": 79,
+  "median_seconds_rrt_connect": 0.006492052999874431,
+  "median_seconds_rrt": 0.034334645000171804
+ },
+ "shortcut": {
+  "median_length_before_rad": 4.9968819587061,
+  "median_length_after_rad": 4.07638221936101,
+  "median_seconds": 8.47725001449362e-05,
+  "paths_verified_free_at_0.005rad": 200,
+  "paths": 200
+ },
+ "execution": {
+  "computed_torque_no_payload": {
+   "runs": 200,
+   "median_rms_joint_error_mrad": 0.027022840588380753,
+   "worst_peak_joint_error_mrad": 0.22986815683700978,
+   "worst_final_joint_error_mrad": 2.067701565522384e-08,
+   "runs_that_touched_something": 0
+  },
+  "pd_gravity_no_payload": {
+   "runs": 200,
+   "median_rms_joint_error_mrad": 0.8473191390441909,
+   "worst_peak_joint_error_mrad": 17.273408564511843,
+   "worst_final_joint_error_mrad": 0.07023882892243094,
+   "runs_that_touched_something": 0
+  },
+  "computed_torque_2kg_unknown_payload": {
+   "runs": 200,
+   "median_rms_joint_error_mrad": 21.157516417172754,
+   "worst_peak_joint_error_mrad": 88.00884922569973,
+   "worst_final_joint_error_mrad": 86.21992533091016,
+   "runs_that_touched_something": 0
+  },
+  "pd_gravity_2kg_unknown_payload": {
+   "runs": 200,
+   "median_rms_joint_error_mrad": 10.19126733006056,
+   "worst_peak_joint_error_mrad": 41.49653069341324,
+   "worst_final_joint_error_mrad": 30.230650631459856,
+   "runs_that_touched_something": 0
+  },
+  "computed_torque_integral_2kg_unknown_payload": {
+   "runs": 200,
+   "median_rms_joint_error_mrad": 2.9934233846362397,
+   "worst_peak_joint_error_mrad": 29.511351995576085,
+   "worst_final_joint_error_mrad": 2.075820555969443,
+   "runs_that_touched_something": 0
+  },
+  "median_duration_s": 4.813165414704875,
+  "max_torque_share_of_limit": 0.5976884801667648,
+  "sim_steps_total": 2963435
+ }
+}
